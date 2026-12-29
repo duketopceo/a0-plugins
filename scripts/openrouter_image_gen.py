@@ -20,6 +20,8 @@ def generate_image(model: str, prompt: str, output_path: str):
     headers = {
         'Authorization': f'Bearer {api_key}',
         'Content-Type': 'application/json',
+        'HTTP-Referer': 'https://github.com/duketopceo/a0-plugins',
+        'X-Title': 'a0-openrouter-image-gen',
     }
 
     payload = {
